@@ -1,0 +1,7 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @post %>
+
+<div id="post-show-app" data-post-id="<%= @post.id %>"></div>
+
+<%= javascript_pack_tag 'post_show' %>

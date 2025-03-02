@@ -1,0 +1,11 @@
+<% content_for :title, "Editing post" %>
+
+<h1>Editing post</h1>
+
+<%= render "form", post: @post %>
+
+<br>
+
+<div id="post-form-app" data-post-id="<%= @post.id %>" data-is-new="false"></div>
+
+<%= javascript_pack_tag 'post_form' %>
